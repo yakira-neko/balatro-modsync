@@ -1,0 +1,14 @@
+# Build outputs and distributed binaries are attached to GitHub Releases.
+/dist/
+/.cache/
+/.gocache/
+/.gopath/
+*.exe
+*.test
+coverage.out
+
+# Local credentials, state, logs, and archives must never be committed.
+config.json
+*.log
+*.sha256
+*.zip

@@ -1,0 +1,16 @@
+{
+  "url": "https://cloud.example.com/remote.php/dav/files/your-user",
+  "username": "your-user",
+  "remote_dir": "BalatroMods",
+  "local_dir": "",
+  "password_env": "MODSYNC_PASSWORD",
+  "concurrency": 4,
+  "timeout_seconds": 30,
+  "retries": 2,
+  "conflict_policy": "skip",
+  "propagate_deletes": false,
+  "archive_mode": false,
+  "archive_name": "balatro-mods.zip",
+  "allow_insecure_http": false,
+  "exclude": []
+}
